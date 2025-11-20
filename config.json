@@ -1,0 +1,21 @@
+{
+  "application": "test-app",
+  "version": "1.1.0",
+  "environment": "development",
+  "settings": {
+    "debug": true,
+    "log_level": "INFO",
+    "max_connections": 10
+  },
+  "authentication": {
+    "enabled": true,
+    "session_timeout": 3600,
+    "max_login_attempts": 3
+  },
+  "security": {
+    "password_min_length": 8,
+    "require_special_chars": true,
+    "encryption_algorithm": "SHA256"
+  }
+}
+EOF
